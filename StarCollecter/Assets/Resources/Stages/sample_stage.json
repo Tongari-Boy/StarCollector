@@ -1,0 +1,27 @@
+{
+    "id": "Stage A",
+    "firstWeight": 1,
+    "weights": [
+        {
+            "id": "Stage B",
+            "weight": 2
+        },
+        {
+            "id": "Stage C",
+            "weight": 3
+        },
+        {
+            "id": "Stage D",
+            "weight": 5
+        }
+    ],
+    "objects": [
+        {
+            "name": "Block",
+            "position": { "x": 0, "y": 0 },
+            "rotation": 0.0,
+            "scale": 1.0,
+            "probability": 1.0
+        }
+    ]
+}
